@@ -1,0 +1,16 @@
+{
+  "name": "tingzhen",
+  "version": "0.2.0",
+  "description": "在 Codex 对话中读取可用的抖音视频，回看原声和动作，按时间点核对与比较。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "听帧 · 抖音视频",
+    "shortDescription": "贴抖音链接或附上原片，在当前对话看画面、听声音、核对时间点。",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "用 $douyin-video 看这条抖音，标出我需要留意的三个时刻。",
+      "用 $douyin-video 比较两段视频中动作和声音的先后顺序。"
+    ],
+    "brandColor": "#5843D6"
+  }
+}

@@ -1,0 +1,16 @@
+/work/
+*.webm
+*.mp4
+!/示例/A.mp4
+!/示例/B.mp4
+*.part
+*.zip
+*.log
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

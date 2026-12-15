@@ -1,0 +1,20 @@
+{
+  "name": "tingzhen-local",
+  "interface": {
+    "displayName": "听帧本地插件"
+  },
+  "plugins": [
+    {
+      "name": "tingzhen",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tingzhen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
