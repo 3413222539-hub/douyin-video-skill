@@ -1,6 +1,6 @@
 {
   "name": "tingzhen",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "在 Codex 对话中读取可用的抖音视频，回看原声和动作，按时间点核对与比较。",
   "skills": "./skills/",
   "interface": {

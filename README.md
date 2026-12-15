@@ -6,7 +6,7 @@
 
 ## 安装
 
-克隆项目后，从仓库根目录安装本地插件。
+可以直接下载 [ZIP 安装包](https://github.com/3413222539-hub/douyin-video-skill/releases/latest/download/tingzhen-codex-skill.zip)，解压后按[使用说明](使用说明.md)操作。使用 Git 时，克隆项目并从仓库根目录安装本地插件。
 
 ```sh
 git clone https://github.com/3413222539-hub/douyin-video-skill.git
@@ -52,3 +52,7 @@ codex plugin list --marketplace tingzhen-local
 ```sh
 node --test tests/douyin.test.mjs
 ```
+
+## 许可证
+
+项目采用 [MIT 许可证](LICENSE)。该许可覆盖本项目随附的代码、文档与合成样片。第三方平台上的视频归各自权利人所有。
